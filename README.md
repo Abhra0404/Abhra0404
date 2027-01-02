@@ -124,6 +124,14 @@ mindset:
 
 → [Read the blog](https://medium.com/@aforabhra/understanding-knowledge-graphs-neo4j-internals-3a00b2519c23)
 
+**04 — Automatic Differentiation: How Autograd Computes Gradients Without Magic**
+
+→ [Read the blog](https://medium.com/@aforabhra/automatic-differentiation-how-autograd-computes-gradients-without-magic-da1bc96d28c0)
+
+**05 — Reverse Engineering Neural Networks: Looking Inside the Black Box**
+
+→ [Read the blog](https://medium.com/@aforabhra/reverse-engineering-neural-networks-looking-inside-the-black-box-39038aa3a336)
+
 `more experiments incoming...`
 
 
